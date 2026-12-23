@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <UiaDir>$(MSBuildProjectDirectory)\obj\$(Configuration)\interop</UiaDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Accessibility" />
+    <Reference Include="CaretInterop">
+      <HintPath>$(UiaDir)\CaretInterop.dll</HintPath>
+      <EmbedInteropTypes>true</EmbedInteropTypes>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+  <Target Name="GenerateInterop" BeforeTargets="ResolveAssemblyReferences"
+          Inputs="$(MSBuildProjectDirectory)\Import-Uia.ps1;$(SystemRoot)\System32\UIAutomationCore.dll"
+          Outputs="$(UiaDir)\CaretInterop.dll">
+    <MakeDir Directories="$(UiaDir)" />
+    <Exec WorkingDirectory="$(UiaDir)"
+          Command="&quot;$(SystemRoot)\System32\WindowsPowerShell\v1.0\powershell.exe&quot; -NoProfile -NonInteractive -ExecutionPolicy Bypass -File &quot;$(MSBuildProjectDirectory)\Import-Uia.ps1&quot;" />
+  </Target>
+</Project>

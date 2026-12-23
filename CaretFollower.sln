@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CaretFollower", "src\CaretFollower.csproj", "{F71CEC91-BFF1-4E08-8D2D-EE3F0D94499A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Orbit", "demo\Orbit.csproj", "{F937E769-5477-463A-924F-A6D2001641A1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tests", "tests\Tests.csproj", "{4C0B2ACF-2F15-4153-969B-0F9775CA9623}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F71CEC91-BFF1-4E08-8D2D-EE3F0D94499A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F71CEC91-BFF1-4E08-8D2D-EE3F0D94499A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F71CEC91-BFF1-4E08-8D2D-EE3F0D94499A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F71CEC91-BFF1-4E08-8D2D-EE3F0D94499A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F937E769-5477-463A-924F-A6D2001641A1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F937E769-5477-463A-924F-A6D2001641A1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F937E769-5477-463A-924F-A6D2001641A1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F937E769-5477-463A-924F-A6D2001641A1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4C0B2ACF-2F15-4153-969B-0F9775CA9623}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4C0B2ACF-2F15-4153-969B-0F9775CA9623}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4C0B2ACF-2F15-4153-969B-0F9775CA9623}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4C0B2ACF-2F15-4153-969B-0F9775CA9623}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
